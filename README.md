@@ -143,6 +143,6 @@ pnpm dev                      # web http://localhost:3001 · api http://localhos
 
 <div align="center">
 
-Made by **[Edwardd-stack](https://github.com/Edwardd-stack)** · 2026
+Made by **[bek-engineer](https://github.com/bek-engineer)** · 2026
 
 </div>
