@@ -26,7 +26,7 @@ Buy raw milk and dairy products by the ton, sign supply contracts, pick up at a 
 | **무엇을 · What** | 유가공 업체를 위한 원유 B2B 거래 — 대량 주문, 월 단위 공급 계약, 창고 픽업, 로트(Lot) 품질 추적 |
 | **역할 · Role** | 1인 개발 — 기획 · ER 설계 · NestJS API · Next.js 웹 · 관리자 화면 · AI 기능 · 배포 |
 | **핵심 · Highlights** | ① 계약 → 매월 주문 자동 생성 (cron) ② 픽업 슬롯 초과 예약을 DB 제약으로 차단 ③ 원유 로트 QR 품질 이력 ④ RAG 챗봇 · AI 계약 초안 · 관리자 AI 코파일럿 |
-| **규모 · Scale** | PostgreSQL 16개 테이블 · NestJS 모듈 17개 · 3개 언어 (ko / en / uz) |
+| **규모 · Scale** | PostgreSQL 18개 테이블 · NestJS 모듈 17개 · 3개 언어 (ko / en / uz) |
 
 ---
 
@@ -94,7 +94,7 @@ packages/shared — 프론트엔드와 백엔드가 함께 쓰는 타입 · enum
 
 <p align="center"><img src="docs/erd.png" alt="Milcow ER diagram" width="100%" /></p>
 
-PostgreSQL 16개 테이블 · 주황색은 핵심 테이블(members · contracts · orders · warehouses · products) · 16 tables, core tables in orange.
+PostgreSQL 18개 테이블 · 주황색은 핵심 테이블(members · contracts · orders · warehouses · products) · 18 tables, core tables in orange.
 
 ---
 
